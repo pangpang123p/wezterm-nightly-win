@@ -10,10 +10,10 @@
 
 ## 这是什么
 
-本仓库是我 Windows 机器上正在使用的 [WezTerm](https://wezterm.org) 终端配置，运行在 **nightly 版**（`20261215-145125-d8534fdf`）上。
+本仓库是Windows 机器上正在使用的 [WezTerm](https://wezterm.org) 终端配置，运行在 **nightly 版**（`20261215-145125-d8534fdf`）上。
 
 - 原模板：[KevinSilvester/wezterm-config](https://github.com/KevinSilvester/wezterm-config)（MIT）→ 经 [QianSong1/wezterm-config](https://github.com/QianSong1/wezterm-config) 转载（该仓库已归档，配置整合进 [abelxiaoxing/abel_config](https://github.com/abelxiaoxing/abel_config)）
-- 我的配置仓库：[pangpang123p/wezterm](https://github.com/pangpang123p/wezterm)（fork + 首轮定制）
+- 当前的配置仓库：[pangpang123p/wezterm](https://github.com/pangpang123p/wezterm)（fork + 首轮定制）
 - **本仓库** = 上述配置的最新状态 + **WezTerm nightly 升级记录与脚本**（专为 Windows 旧版 conhost 问题而做）
 
 > 为什么用 nightly？最后一个正式版 `20240203` 捆绑的旧版 conhost 会损坏鼠标事件上报通道——在 [pi](https://github.com/earendil-works/pi) 编码代理的全屏模式下表现为**滚轮失效**和**输入框冒出数字残片**。升级 nightly 后全部解决，详见 [docs/upgrade-nightly.md](./docs/upgrade-nightly.md)。
